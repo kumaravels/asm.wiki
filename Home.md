@@ -20,19 +20,38 @@
 
 # Database:-
 
-***
+Account -> Account_Actual_Ticket_Dump -> Account_ASM_Ticket_Dump 
 
 ***
 
 # Technologies:-
 
-***
+* Sprint Boot
+* Hibernate
+* JSF, Prime faces, JSP, Spring MVC, Servlets
+* H2, MySql, Sql Server
+* Maven
+* Junit
+* Jasper Reports
+* Libraries
+  * Open CSV
+  * H2 db
+  * Apache poi
+  * Jasper Reports
+
 
 ***
 
 # Package:-
 
-***
+com.asm.automation
+
+com.asm.automation.model
+
+com.asm.automation.controller
+
+com.asm.automation.service
+
 
 ***
 
