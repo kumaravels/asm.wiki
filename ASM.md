@@ -1,7 +1,7 @@
 # Screens:-
 
 ***
-1. Login
+### 1. Login
 * Admin User
     * Configuration Step
       * Ticket Categorization
@@ -12,11 +12,13 @@
         * MySql
         * Sql Server
 * General User
-2. Account & Ticket Dump
-3. ASM Template Mapping
-4. Data Storage
+### 2. Account & Ticket Dump
 
-5. Reporting
+### 3. ASM Template Mapping
+
+### 4. Data Storage
+
+### 5. Reporting
   * Volumetric Analysis
   * 3 R Analysis
   * Automation Analysis
