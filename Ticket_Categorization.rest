@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<asm-analysis>
+	<primary name="Access">
+		<secondary name="Login /Password Issues">
+			<key-words>password|reset|login</key-words>
+			<reason-code>Password reset</reason-code>
+		</secondary>
+		<secondary name="User Creation/Modification">
+			<key-words>user|account|user creation|account creation|user modification|account modification</key-words>
+			<reason-code>Access Related Issues</reason-code>
+		</secondary>
+		<secondary name="Giving Permission to different role/application">
+			<key-words>access|role|account|permission</key-words>
+			<reason-code>Access Related Issues</reason-code>
+		</secondary>
+		<secondary name="Authorization error">
+			<key-words>authorization</key-words>
+			<reason-code>Access Related Issues</reason-code>
+		</secondary>
+		<secondary name="Connectivity">
+			<key-words>connectivity</key-words>
+			<reason-code>Access Related Issues</reason-code>
+		</secondary>
+	</primary>
+	<primary name="Database">
+		<secondary name="Data Extraction">
+			<key-words>data extract|data report|db extract</key-words>
+			<reason-code>DB Issues</reason-code>
+		</secondary>
+		<secondary name="Data Upload">
+			<key-words>data struck|update issue|data upload</key-words>
+			<reason-code>DB Issues</reason-code>
+		</secondary>
+		<secondary name="Execution of DML or SPs">
+			<key-words>dml execution|stored procedure execution|stored proc|sp execution</key-words>
+			<reason-code>DB Issues</reason-code>
+		</secondary>
+		<secondary name="Static data changes">
+			<key-words>datafix|dbscript|script|sql|query|oracle</key-words>
+			<reason-code>DB Issues</reason-code>
+		</secondary>
+		<secondary name="DB Performance Issues">
+			<key-words>index|db slow|script execution slow|sql slow|query execution slow|oracle failure</key-words>
+			<reason-code>DB Issues</reason-code>
+		</secondary>
+	</primary>
+	<primary name="Batch issue">
+		<secondary name="Deadlock">
+			<key-words>deadlock|batch dead|table lock|db lockt</key-words>
+			<reason-code>Batch issue</reason-code>
+		</secondary>
+		<secondary name="Batch failure (Job Status, Job Failure, Job not completed, Job Aborted)">
+			<key-words>batch failure|jab failure|job status|job aborted|batch stopped|batch not complete|job not complete</key-words>
+			<reason-code>Batch issue</reason-code>
+		</secondary>
+		<secondary name="Delay">
+			<key-words>batch delay|batch execution delay|job delay|job execution delay</key-words>
+			<reason-code>Batch issue</reason-code>
+		</secondary>		
+	</primary>
+	<primary name="Directory / File Operations">
+		<secondary name="File operations">
+			<key-words>file issue|file read|cant read file|file not open</key-words>
+			<reason-code>File Issues</reason-code>
+		</secondary>
+		<secondary name="Directory Services">
+			<key-words>directory not access|directory access failure|not open directory|directory open error</key-words>
+			<reason-code>Directory Issues</reason-code>
+		</secondary>		
+	</primary>
+	<primary name="Generic IT">
+		<secondary name="Duplicate">
+			<key-words>duplicate</key-words>
+			<reason-code>Duplicate</reason-code>
+		</secondary>
+		<secondary name="Restart">
+			<key-words>restart|reboot</key-words>
+			<reason-code>Server restart</reason-code>
+		</secondary>				
+	</primary>
+</asm-analysis>
