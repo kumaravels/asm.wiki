@@ -4,7 +4,7 @@
 ### 1. Login
 * Admin User
     * Configuration Step
-      * Ticket Categorization
+      * [Ticket Categorization](https://github.com/kumaravels/asm/wiki/Ticket_Categorization)
       * ASM Template
       * ASM Automation Controls
       * Database
